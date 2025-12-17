@@ -1,0 +1,20 @@
+import java.util.ArrayList;
+
+public class ArrayListBasics {
+    public static void main(String[] args){
+        ArrayList<String> fruits = new ArrayList<>();
+        fruits.add("Apple");
+        fruits.add("mango");
+        fruits.add("banana");
+        fruits.add("guava");
+        System.out.println("Initial ArrayList : ");
+        String first = fruits.get(0);
+        System.out.println("First element:");
+        fruits.set(1,"Orange");
+        System.out.println("After set(1,\"Orange\"):" );
+        fruits.remove(2);
+        System.out.println("After remove(2)");
+        
+    
+    }
+}

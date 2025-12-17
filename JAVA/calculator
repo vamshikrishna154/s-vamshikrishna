@@ -1,0 +1,9 @@
+public class calculator {
+    public static void main(palindromewithstrings[] args) {
+        System.out.println("enter the first number:");
+        System.out.println("enter the second number:");
+    
+        System.out.println("The sum is: " + sum);
+    }
+    
+}
